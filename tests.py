@@ -67,6 +67,10 @@ class TestRectangle(unittest.TestCase):
     def test_area_negative_side(self):
         with self.assertRaises(ValueError):
             rectangle_area(-3, 4)
+            
+    def test_area_negative_side2(self):
+        with self.assertRaises(ValueError):
+            rectangle_area(3, -4)
     
     def test_area_both_negative_side(self):
         with self.assertRaises(ValueError):
@@ -102,6 +106,10 @@ class TestRectangle(unittest.TestCase):
     def test_perimeter_negative_one_side(self):
         with self.assertRaises(ValueError):
             rectangle_perimeter(3, -4)
+            
+    def test_perimeter_negative_one_side2(self):
+        with self.assertRaises(ValueError):
+            rectangle_perimeter(-3, 4)
 
     def test_perimeter_both_sides_negative(self):
         with self.assertRaises(ValueError):

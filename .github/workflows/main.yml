@@ -2,7 +2,7 @@ name: CI - Unit Tests
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "tests_v1" ]
 
 jobs:
   test:
